@@ -6,8 +6,8 @@ A web-based application built using Python, Streamlit, and SQLite to manage and 
 
 Deployed on Streamlit Community Cloud
 
-👉 (Add your deployed app link here after deployment)
 
+(https://student-performance-analyzerr.streamlit.app/
 
 
 📌 Features
